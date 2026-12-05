@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="stary-night.gif" alt="Banner" width="100%" />
+<img src="picture.png" alt="Banner" width="100%" />
 
 # Welcome to Saptadeep's GitHub `</>`
 
@@ -17,7 +17,12 @@
 <tr>
 <td width="70%">
 
-I open Github to distract me from the horrors of life
+Love looking beneath Layers of Architecture, Figuring out how Algorithms work, 
+and Learning. 
+
+I open Github to distract myself from the horrors of life.
+
+Currently workin on Harnessing AI, NotesNest, and being a active member of Open Source community.
 
 </td>
 <td width="30%" align="center">

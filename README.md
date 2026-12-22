@@ -64,6 +64,7 @@ Currently workin on Harnessing AI, NotesNest, and being a active member of Open 
 A personal voice assistance
 
 <img src="https://img.shields.io/badge/Python-A82A3A?style=flat-square&logo=python&logoColor=white" />
+
 <img src="https://img.shields.io/badge/React-A82A3A?style=flat-square&logo=react&logoColor=white" />
 
 <img src="https://img.shields.io/github/stars/saptadeep12/Denet?style=flat-square&color=A82A3A&labelColor=1a0a0d" />
@@ -85,6 +86,7 @@ A webapp which is for students of my college course, which holds pyq papers, Not
 <img src="https://img.shields.io/badge/MySQL-A82A3A?style=flat-square&logo=mysql&logoColor=white" />
 
 <img src="https://img.shields.io/github/stars/saptadeep12/NotesNest?style=flat-square&color=A82A3A&labelColor=1a0a0d" />
+
 <img src="https://img.shields.io/github/last-commit/saptadeep12/NotesNest?style=flat-square&color=A82A3A&labelColor=1a0a0d" />
 
 <a href="https://github.com/saptadeep12/NotesNest"><img src="https://img.shields.io/badge/VIEW_REPO-E63946?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -92,8 +94,6 @@ A webapp which is for students of my college course, which holds pyq papers, Not
 </td>
 </tr>
 </table>
-
-<p align="center"><img src="https://github-readme-stats.shion.dev/api?username=saptadeep12&show_icons=true&hide_border=true&bg_color=000000&title_color=E63946&text_color=FF6B7A&icon_color=E63946&ring_color=E63946" height="180" /></p>
 
 <img src="./profile-3d-contrib/mars.svg" width="100%" />
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="picture.png" alt="Banner" width="100%" />
+<img src="download.jpg" alt="Banner" width="100%" />
 
 # 
 

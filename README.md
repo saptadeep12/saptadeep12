@@ -99,3 +99,5 @@ A webapp which is for students of my college course, which holds pyq papers, Not
 
 
 <p align="center"><i>"Indifferent"</i></p>
+
+![Profile views](https://komarev.com/ghpvc/?username=saptadeep12&label=Profile%20views&color=blue&style=flat)
